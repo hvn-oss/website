@@ -8,4 +8,13 @@ export default defineConfig({
   worker: {
     compatibility_date: "2026-03-24",
   },
+  cloudflare: {
+    name: "website",
+    workers_dev: false,
+    preview_urls: false,
+    routes: [
+      { pattern: "hvn-oss.com", custom_domain: true },
+      { pattern: "www.hvn-oss.com", custom_domain: true },
+    ],
+  },
 });
