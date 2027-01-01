@@ -24,6 +24,9 @@ importers:
       '@cloudflare/oxlint-config':
         specifier: ^0.4.0
         version: 0.4.0(oxlint@1.99.0(vite-plus@1.12.0(@types/node@26.6.12)(@vitest/ui@5.1.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)(typescript@7.1.2)(yaml@2.9.1)))(tsrs@7.1.0)(vite-plus@1.12.0(@types/node@26.6.12)(@vitest/ui@5.1.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)(typescript@7.1.2)(yaml@2.9.1))
+      '@hvn-oss/routing':
+        specifier: 0.1.0
+        version: 0.1.0
       '@types/react':
         specifier: ^19.3.4
         version: 19.3.4
@@ -718,6 +721,9 @@ packages:
     engines: {node: '>=16.9.0'}
     peerDependencies:
       hono: '>=4.13.9 || ^5.0.0-0'
+
+  '@hvn-oss/routing@0.1.0':
+    resolution: {integrity: sha512-Ow+f1NbZMRGF6Svh+s0w51+/e5Gwx5Xj/IqvoynvJp7WIK+rb4lWGbylpH3S51N8rpdYYn+LadRMRWjkwN5Ncg==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -3238,6 +3244,8 @@ snapshots:
   '@hono/deno@1.0.6(hono@5.0.6)':
     dependencies:
       hono: 5.0.6
+
+  '@hvn-oss/routing@0.1.0': {}
 
   '@img/colour@1.1.0': {}
 

@@ -3,6 +3,8 @@ allowBuilds:
   esbuild: true
   sharp: true
   workerd: true
+minimumReleaseAgeExclude:
+  - "@hvn-oss/routing@0.1.0"
 overrides:
   vite@*: npm:@voidzero-dev/vite-plus-core@8.4.5000
 peerDependencyRules:

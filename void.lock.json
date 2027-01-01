@@ -1,9 +1,28 @@
 {
   "version": 1,
-  "source": {},
+  "source": {
+    "name": "website",
+    "workers_dev": false,
+    "preview_urls": false,
+    "routes": [
+      {
+        "pattern": "hvn-oss.com",
+        "custom_domain": true
+      }
+    ]
+  },
   "resolved": {
     "account_id": "98bd1b3043967120cc100d9ea7dfabca",
-    "compatibility_date": "2026-03-24"
+    "compatibility_date": "2026-03-24",
+    "name": "website",
+    "workers_dev": false,
+    "preview_urls": false,
+    "routes": [
+      {
+        "pattern": "hvn-oss.com",
+        "custom_domain": true
+      }
+    ]
   },
-  "text": "{\n  \"account_id\": \"98bd1b3043967120cc100d9ea7dfabca\",\n  \"compatibility_date\": \"2026-03-24\"\n}\n"
+  "text": "{\n  \"account_id\": \"98bd1b3043967120cc100d9ea7dfabca\",\n  \"compatibility_date\": \"2026-03-24\",\n  \"name\": \"website\",\n  \"workers_dev\": false,\n  \"preview_urls\": false,\n  \"routes\": [\n    {\n      \"pattern\": \"hvn-oss.com\",\n      \"custom_domain\": true\n    }\n  ]\n}\n"
 }
