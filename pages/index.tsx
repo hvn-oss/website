@@ -30,6 +30,9 @@ export default function HomePage() {
           <p>Your questions, answered</p>
           <ul>
             <li>
+              <a href="/ui/">HVN UI</a>
+            </li>
+            <li>
               <a href="https://void.cloud/guide/quickstart" target="_blank" rel="noreferrer">
                 Quickstart
               </a>
